@@ -13,7 +13,7 @@ class Handler(BaseHTTPRequestHandler):
 
         elif self.path == "/health":
             response = {
-                "status": "error"
+                "status": "ok"
             }
             self.send_response(200)
 
